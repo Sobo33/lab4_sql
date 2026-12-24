@@ -102,7 +102,6 @@ try {
 
     show('SELECT * FROM hotels ORDER BY name DESC');
 
-    // Сортировка по количеству звёзд
     show('SELECT * FROM hotels ORDER BY stars ASC, id');
 
     show('SELECT * FROM hotels ORDER BY stars DESC, id');
